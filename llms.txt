@@ -1,0 +1,24 @@
+# Rajesh Kumar Tharu
+
+> Personal portfolio of Rajesh Kumar Tharu, an AWS Certified Solutions Architect – Associate and IT professional focused on AWS cloud architecture, cloud infrastructure, Python, Linux, and technology projects.
+
+## About
+
+This website presents Rajesh Kumar Tharu's professional profile, technical skills, AWS certification, projects, and experience.
+
+## Areas of Focus
+
+- AWS Cloud Architecture
+- AWS Solutions Architecture
+- Cloud Infrastructure
+- Python and Django
+- Linux
+- PostgreSQL
+
+## Website
+
+- [Official Portfolio](https://rajeshkumartharu.com.np/)
+
+## Contact and Professional Information
+
+Visit the official portfolio for professional information, project details, and available contact links.
